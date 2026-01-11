@@ -1,0 +1,12 @@
+{
+  "name": "sql-injection-scenario",
+  "version": "1.0.0",
+  "description": "Practitioner Scenario: SQL Injection Vulnerability Detection",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/run-tests.js"
+  },
+  "keywords": ["practitioner", "security", "sql-injection"],
+  "license": "MIT"
+}
